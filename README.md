@@ -92,7 +92,7 @@ The application will open automatically in your default web browser (typically a
 
 ## 👨‍💻 Author
 
-**Vignesh VS**  
-Department of Computer Science and Engineering  
-Meenakshi College of Engineering (3rd Year, Section B)  
-Reg. No.: `311424104088`
+**Karthikeyan S**  
+Department of Artificial Intelligence and Data Science  
+Meenakshi College of Engineering (3rd Year, Section A)  
+Reg. No.: `311424243303`
